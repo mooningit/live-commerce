@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>signup.html</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>회원가입</h1>
+<input id="signId" placeholder="아이디">
+<input id="signEmail" placeholder="이메일">
+<input id="signPw" type="password" placeholder="비밀번호">
+<button onclick="signup()">가입하기</button>
+<script>
+function signup() {
+  const id = document.getElementById('signId').value;
+  const email = document.getElementById('signEmail').value;
+  const pw = document.getElementById('signPw').value;
+  if (id && email && pw) {
+    alert('회원가입 완료!');
+    window.location.href = 'login.html';
+  } else {
+    alert('모든 정보를 입력해주세요');
+  }
+}
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>login.html</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>로그인</h1>
+<input id="loginId" placeholder="아이디">
+<input id="loginPw" type="password" placeholder="비밀번호">
+<button onclick="login()">로그인</button>
+<script>
+function login() {
+  const id = document.getElementById('loginId').value;
+  const pw = document.getElementById('loginPw').value;
+  if (id && pw) {
+    alert(id + '님 환영합니다!');
+    window.location.href = 'index.html';
+  } else {
+    alert('아이디와 비밀번호를 입력해주세요');
+  }
+}
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

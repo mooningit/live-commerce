@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>live.html</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>라이브 방송</h1>
+<div style="border:1px solid #ccc;padding:10px;margin-bottom:10px;">[라이브 방송 중입니다]</div>
+<div id="chatBox" style="height:150px; overflow-y:scroll; border:1px solid #ccc; margin-bottom:10px;"></div>
+<input id="chatInput" placeholder="메시지 입력">
+<button onclick="sendMessage()">보내기</button>
+<script>
+function sendMessage() {
+  const input = document.getElementById('chatInput');
+  const chatBox = document.getElementById('chatBox');
+  if (input.value.trim()) {
+    const msg = document.createElement('div');
+    msg.textContent = input.value;
+    chatBox.appendChild(msg);
+    chatBox.scrollTop = chatBox.scrollHeight;
+    input.value = '';
+  }
+}
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

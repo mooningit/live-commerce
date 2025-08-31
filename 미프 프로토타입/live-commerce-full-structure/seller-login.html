@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>seller-login.html</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>사업자 로그인</h1>
+<input id="sellerId" placeholder="사업자번호">
+<input id="sellerPw" type="password" placeholder="비밀번호">
+<button onclick="sellerLogin()">사업자 로그인</button>
+<script>
+function sellerLogin() {
+  const id = document.getElementById('sellerId').value;
+  const pw = document.getElementById('sellerPw').value;
+  if (id && pw) {
+    alert('사업자 로그인 완료');
+    window.location.href = 'seller.html';
+  } else {
+    alert('입력 정보를 확인해주세요');
+  }
+}
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+console.log('LiveCommerce script loaded');

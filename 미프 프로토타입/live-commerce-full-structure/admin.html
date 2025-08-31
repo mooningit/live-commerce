@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>admin.html</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>관리자 로그인</h1>
+<input id="adminId" placeholder="ID">
+<input id="adminPw" type="password" placeholder="Password">
+<button onclick="adminLogin()">로그인</button>
+<script>
+function adminLogin() {
+  const id = document.getElementById('adminId').value;
+  const pw = document.getElementById('adminPw').value;
+  if (id === 'a1234' && pw === '1234') {
+    alert('관리자 로그인 성공');
+  } else {
+    alert('접근 불가');
+  }
+}
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>
